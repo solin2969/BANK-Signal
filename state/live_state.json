@@ -2,11 +2,21 @@
   "symbol": "BTCUSDT",
   "mode": "paper",
   "paper_until": "2026-07-31",
-  "equity": 0.9943174180926494,
-  "position": null,
-  "last_bar": "2026-12-02 15:00:00+00:00",
-  "trades": 84,
-  "wins": 50,
-  "updated_at": "2026-12-02T16:02:29+00:00",
+  "equity": 1.0036448383198782,
+  "position": {
+    "direction": "short",
+    "source": "whale_short",
+    "entry_time": "2026-12-03 12:00:00+00:00",
+    "entry_price": 51433.95,
+    "stop": 60199.28,
+    "initial_stop": 60199.28,
+    "target": 33903.28999999999,
+    "best_fav": 0.001089358293500671,
+    "bars_held": 5
+  },
+  "last_bar": "2026-12-03 17:00:00+00:00",
+  "trades": 86,
+  "wins": 52,
+  "updated_at": "2026-12-03T18:04:29+00:00",
   "version": 1
 }
