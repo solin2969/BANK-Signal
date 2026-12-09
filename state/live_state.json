@@ -2,11 +2,11 @@
   "symbol": "BTCUSDT",
   "mode": "paper",
   "paper_until": "2026-07-31",
-  "equity": 1.0078205653902763,
+  "equity": 1.0090881240171246,
   "position": null,
-  "last_bar": "2026-12-08 23:00:00+00:00",
-  "trades": 89,
-  "wins": 54,
-  "updated_at": "2026-12-09T00:38:06+00:00",
+  "last_bar": "2026-12-09 11:00:00+00:00",
+  "trades": 90,
+  "wins": 55,
+  "updated_at": "2026-12-09T12:37:03+00:00",
   "version": 1
 }

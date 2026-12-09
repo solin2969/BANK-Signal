@@ -2,13 +2,13 @@
   "symbol": "BTCUSDT",
   "mode": "paper",
   "paper_until": "2026-07-31",
-  "equity": 1.0078205653902763,
-  "trades": 89,
-  "wins": 54,
+  "equity": 1.0090881240171246,
+  "trades": 90,
+  "wins": 55,
   "position": null,
-  "last_bar": "2026-12-08 23:00:00+00:00",
-  "updated_at": "2026-12-09T00:38:06+00:00",
-  "price": 47328.08,
+  "last_bar": "2026-12-09 11:00:00+00:00",
+  "updated_at": "2026-12-09T12:37:03+00:00",
+  "price": 48582.57,
   "recent_trades": [
     {
       "entry_time": "2026-07-26 22:00:00+00:00",
@@ -1077,6 +1077,18 @@
       "ret_pct": 0.0911439618,
       "r_multiple": 0.6219529515,
       "equity": 1.0078205654
+    },
+    {
+      "entry_time": "2026-12-09 07:00:00+00:00",
+      "exit_time": "2026-12-09 10:00:00+00:00",
+      "direction": "long",
+      "source": "breakout_long",
+      "entry_price": 48267.71,
+      "exit_price": 48596.471,
+      "exit_reason": "staircase-lock",
+      "ret_pct": 0.0054111995,
+      "r_multiple": 0.1257722526,
+      "equity": 1.009088124
     }
   ]
 }
