@@ -2,13 +2,23 @@
   "symbol": "BTCUSDT",
   "mode": "paper",
   "paper_until": "2026-07-31",
-  "equity": 1.0178341973570297,
-  "trades": 94,
-  "wins": 59,
-  "position": null,
-  "last_bar": "2026-12-16 05:00:00+00:00",
-  "updated_at": "2026-12-16T06:56:58+00:00",
-  "price": 44756.42,
+  "equity": 1.020680550768264,
+  "trades": 95,
+  "wins": 60,
+  "position": {
+    "direction": "short",
+    "source": "whale_short",
+    "entry_time": "2026-12-16 16:00:00+00:00",
+    "entry_price": 42883.94,
+    "stop": 45570.72,
+    "initial_stop": 45570.72,
+    "target": 37510.380000000005,
+    "best_fav": 0.0,
+    "bars_held": 0
+  },
+  "last_bar": "2026-12-16 16:00:00+00:00",
+  "updated_at": "2026-12-16T17:53:44+00:00",
+  "price": 42883.94,
   "recent_trades": [
     {
       "entry_time": "2026-07-26 22:00:00+00:00",
@@ -1137,6 +1147,18 @@
       "ret_pct": 0.007112315,
       "r_multiple": 0.1763904058,
       "equity": 1.0178341974
+    },
+    {
+      "entry_time": "2026-12-16 14:00:00+00:00",
+      "exit_time": "2026-12-16 16:00:00+00:00",
+      "direction": "short",
+      "source": "whale_short",
+      "entry_price": 43445.97,
+      "exit_price": 42721.221,
+      "exit_reason": "staircase-lock",
+      "ret_pct": 0.0155646134,
+      "r_multiple": 0.2796480427,
+      "equity": 1.0206805508
     }
   ]
 }
