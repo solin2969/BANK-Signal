@@ -3,10 +3,20 @@
   "mode": "paper",
   "paper_until": "2026-07-31",
   "equity": 1.0217515119817129,
-  "position": null,
-  "last_bar": "2026-12-21 00:00:00+00:00",
+  "position": {
+    "direction": "short",
+    "source": "breakout_short",
+    "entry_time": "2026-12-21 02:00:00+00:00",
+    "entry_price": 45644.5,
+    "stop": 47442.16,
+    "initial_stop": 47442.16,
+    "target": 42049.17999999999,
+    "best_fav": 0.005548313597476148,
+    "bars_held": 5
+  },
+  "last_bar": "2026-12-21 07:00:00+00:00",
   "trades": 96,
   "wins": 61,
-  "updated_at": "2026-12-21T01:58:08+00:00",
+  "updated_at": "2026-12-21T08:44:35+00:00",
   "version": 1
 }
