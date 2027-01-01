@@ -5,10 +5,20 @@
   "equity": 1.016845385909204,
   "trades": 100,
   "wins": 64,
-  "position": null,
-  "last_bar": "2027-01-01 07:00:00+00:00",
-  "updated_at": "2027-01-01T08:03:12+00:00",
-  "price": 49422.96,
+  "position": {
+    "direction": "short",
+    "source": "breakout_short",
+    "entry_time": "2027-01-01 14:00:00+00:00",
+    "entry_price": 48955.33,
+    "stop": 49728.99,
+    "initial_stop": 49728.99,
+    "target": 47408.01000000001,
+    "best_fav": 0.0014059756108272938,
+    "bars_held": 1
+  },
+  "last_bar": "2027-01-01 15:00:00+00:00",
+  "updated_at": "2027-01-01T16:36:28+00:00",
+  "price": 49102.2,
   "recent_trades": [
     {
       "entry_time": "2026-07-26 22:00:00+00:00",
