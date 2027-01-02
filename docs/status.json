@@ -2,23 +2,13 @@
   "symbol": "BTCUSDT",
   "mode": "paper",
   "paper_until": "2026-07-31",
-  "equity": 1.016845385909204,
-  "trades": 100,
-  "wins": 64,
-  "position": {
-    "direction": "short",
-    "source": "breakout_short",
-    "entry_time": "2027-01-01 14:00:00+00:00",
-    "entry_price": 48955.33,
-    "stop": 47532.945999999996,
-    "initial_stop": 49728.99,
-    "target": 47408.01000000001,
-    "best_fav": 0.03026534597969213,
-    "bars_held": 7
-  },
-  "last_bar": "2027-01-01 21:00:00+00:00",
-  "updated_at": "2027-01-01T22:39:15+00:00",
-  "price": 47847.46,
+  "equity": 1.035198839217143,
+  "trades": 101,
+  "wins": 65,
+  "position": null,
+  "last_bar": "2027-01-02 02:00:00+00:00",
+  "updated_at": "2027-01-02T03:18:58+00:00",
+  "price": 47228.61,
   "recent_trades": [
     {
       "entry_time": "2026-07-26 22:00:00+00:00",
@@ -1219,6 +1209,18 @@
       "ret_pct": -0.00755459,
       "r_multiple": -1.219917915,
       "equity": 1.0168453859
+    },
+    {
+      "entry_time": "2027-01-01 14:00:00+00:00",
+      "exit_time": "2027-01-01 22:00:00+00:00",
+      "direction": "short",
+      "source": "breakout_short",
+      "entry_price": 48955.33,
+      "exit_price": 47532.946,
+      "exit_reason": "staircase-lock",
+      "ret_pct": 0.0285241709,
+      "r_multiple": 1.804940413,
+      "equity": 1.0351988392
     }
   ]
 }
